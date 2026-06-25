@@ -1,0 +1,6 @@
+{
+  "name": "Gbd kart",
+  "description": "Gbd kart is a beautiful, offline-first online shopping application with category filtering, a secure persistent cart, and a detailed customer review and rating system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
